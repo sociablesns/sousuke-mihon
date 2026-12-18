@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>案B 参道の短冊 — そうすけ見本</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Antique&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --enji:#7a1c18; --enji-deep:#5c1210; --enji-hi:#a1362f;
+  --cream:#f3e6cf; --cream-deep:#ead7bb; --wood:#caa482; --wood-deep:#8a6a4c; --sumi:#3b2524;
+  --paper:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Zen Kaku Gothic New",sans-serif;background:var(--cream);color:var(--sumi);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.paper{position:fixed;inset:0;background:var(--paper);mix-blend-mode:multiply;pointer-events:none;z-index:50}
+.sample{background:var(--sumi);color:var(--cream);font-size:11px;text-align:center;padding:5px;letter-spacing:.08em}
+
+/* ---------- のれん（ヘッダー） ---------- */
+.noren{position:relative;display:flex;height:84px;filter:drop-shadow(0 4px 6px rgba(59,37,36,.18))}
+.noren__p{flex:1;background:var(--enji);transform-origin:50% 0;animation:sway 5s ease-in-out infinite;
+  clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
+.noren__p:nth-child(2){animation-delay:-1.6s}.noren__p:nth-child(3){animation-delay:-3.2s}
+.noren__p+.noren__p{margin-left:3px}
+@keyframes sway{0%,100%{transform:skewX(0)}50%{transform:skewX(1.6deg)}}
+.noren__name{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;pointer-events:none}
+.noren__name b{font-family:"Zen Antique",serif;font-weight:400;font-size:30px;color:var(--cream);letter-spacing:.3em;padding-left:.3em}
+.noren__name img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:28% 52%;border:1.5px solid var(--cream)}
+.lang{position:absolute;right:10px;bottom:-22px;display:flex;background:var(--cream);border:1px solid var(--enji);border-radius:3px;overflow:hidden;z-index:3}
+.lang a{min-width:46px;min-height:36px;display:grid;place-items:center;font-size:12px;font-weight:700;color:var(--enji);text-decoration:none}
+.lang a[aria-current]{background:var(--enji);color:var(--cream)}
+
+/* ---------- 最初の画面 ---------- */
+.hero{position:relative;padding:34px 16px 0}
+.fuji{position:absolute;left:-6px;top:-4px;width:84px;height:120px;z-index:2;transform-origin:50% 0;animation:sway2 6s ease-in-out infinite}
+.fuji path,.fuji ellipse{fill:none;stroke:var(--enji-hi);stroke-width:1.2}
+.fuji ellipse{fill:rgba(161,54,47,.08)}
+@keyframes sway2{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+
+.stage{position:relative;height:388px}
+.photo{position:absolute;left:8px;top:6px;width:64%;aspect-ratio:3/4;background:#fff;padding:7px 7px 30px;transform:rotate(-3.5deg);
+  box-shadow:0 10px 24px rgba(59,37,36,.25);animation:settle .8s .2s cubic-bezier(.2,1.3,.4,1) both}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block}
+.photo figcaption{position:absolute;left:0;right:0;bottom:6px;text-align:center;font-family:"Zen Antique",serif;font-size:13px;color:var(--enji);letter-spacing:.1em}
+.photo--back{left:auto;right:4px;top:150px;width:44%;transform:rotate(5deg);animation-delay:.35s;padding-bottom:22px}
+.photo--back figcaption{font-size:11px}
+@keyframes settle{from{transform:rotate(-12deg) translateY(30px)}}
+.photo--back{animation-name:settle2}
+@keyframes settle2{from{transform:rotate(14deg) translateY(30px)}}
+
+.rail{position:absolute;right:0;top:0;width:52%;height:12px;background:linear-gradient(var(--wood),var(--wood-deep));border-radius:2px;box-shadow:0 3px 5px rgba(59,37,36,.25);z-index:3}
+.tanzaku{position:absolute;top:10px;z-index:3;transform-origin:50% 0;animation:swing 3.6s ease-in-out infinite}
+.tanzaku::before{content:"";position:absolute;left:50%;top:-6px;width:1px;height:12px;background:var(--sumi)}
+.tanzaku div{margin-top:6px;background:var(--cream);border:2px solid var(--enji-hi);outline:1px solid var(--enji-hi);outline-offset:-6px;
+  writing-mode:vertical-rl;font-family:"Zen Antique",serif;font-size:17px;letter-spacing:.1em;color:var(--sumi);padding:14px 9px 12px;line-height:1.25;
+  box-shadow:2px 6px 10px rgba(59,37,36,.18)}
+.tanzaku div small{display:block;font-family:"Zen Kaku Gothic New";font-weight:700;font-size:10.5px;color:var(--enji);margin-top:10px;letter-spacing:0;text-combine-upright:none}
+.t1{right:112px;animation-delay:-.4s}.t2{right:60px;animation-delay:-1.5s}.t3{right:8px;animation-delay:-2.6s}
+@keyframes swing{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(2.5deg)}}
+.tanzaku:active{animation-duration:.6s}
+
+.copy{position:relative;margin-top:6px;padding:0 4px}
+.copy__eyebrow{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.14em;color:var(--enji);border:1px solid var(--enji);padding:3px 8px}
+.copy h1{font-family:"Zen Antique",serif;font-weight:400;font-size:31px;line-height:1.38;letter-spacing:.04em;color:var(--enji);margin-top:10px}
+.status{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12.5px;font-weight:700}
+.status i{width:8px;height:8px;border-radius:50%;background:#c9822f}
+
+.kifuda{display:flex;gap:10px;margin:16px 0 20px}
+.kifuda a{flex:1;min-height:52px;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;
+  clip-path:polygon(8px 0,calc(100% - 8px) 0,100% 8px,100% calc(100% - 8px),calc(100% - 8px) 100%,8px 100%,0 calc(100% - 8px),0 8px);transition:transform .15s}
+.kifuda a:first-child{background:var(--enji);color:var(--cream)}
+.kifuda a:last-child{background:var(--wood);color:var(--sumi)}
+.kifuda a:active{transform:translateY(2px)}
+
+.ticker{background:var(--enji);color:var(--cream);overflow:hidden;white-space:nowrap}
+.ticker__in{display:inline-block;padding:9px 0;font-family:"Zen Antique",serif;font-size:15px;letter-spacing:.18em;animation:tick 22s linear infinite}
+.ticker__in em{font-style:normal;color:var(--wood);margin:0 14px}
+@keyframes tick{to{transform:translateX(-50%)}}
+.note{font-size:12px;opacity:.7;text-align:center;padding:16px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="paper" aria-hidden="true"></div>
+<div class="sample">見本 — Sociable 制作（ご確認用）・案B「参道の短冊」</div>
+<header class="noren">
+  <div class="noren__p"></div><div class="noren__p"></div><div class="noren__p"></div>
+  <div class="noren__name"><img src="../assets/img/hero-shrimp.jpg" alt=""><b>そうすけ</b></div>
+  <nav class="lang"><a href="#">EN</a><a href="#" aria-current="page">日本語</a></nav>
+</header>
+<main class="hero">
+  <svg class="fuji" viewBox="0 0 84 120" aria-hidden="true">
+    <path d="M10 0c6 20 14 30 30 34M40 34c-2 20 2 40 0 80"/>
+    <ellipse cx="40" cy="44" rx="10" ry="6"/><ellipse cx="34" cy="56" rx="9" ry="5.5"/><ellipse cx="45" cy="64" rx="8.5" ry="5"/>
+    <ellipse cx="37" cy="75" rx="7.5" ry="4.5"/><ellipse cx="43" cy="85" rx="6.5" ry="4"/><ellipse cx="39" cy="95" rx="5" ry="3.2"/><ellipse cx="41" cy="104" rx="3.5" ry="2.4"/>
+    <path d="M40 34c10-6 20-4 26 4-8 4-18 2-26-4z"/></svg>
+  <div class="stage">
+    <figure class="photo"><img src="../assets/img/hero-shrimp.jpg" alt="うちわとえび串"><figcaption>名物 えび串</figcaption></figure>
+    <figure class="photo photo--back"><img src="../assets/img/combo.jpg" alt="黒毛和牛串"><figcaption>えび串と和牛串</figcaption></figure>
+    <div class="rail" aria-hidden="true"></div>
+    <div class="tanzaku t1"><div>えび串<small>1,000円</small></div></div>
+    <div class="tanzaku t2"><div>和牛串<small>2,000円</small></div></div>
+    <div class="tanzaku t3"><div>だし巻き<small>500円</small></div></div>
+  </div>
+  <div class="copy">
+    <p class="copy__eyebrow">清水坂の串焼き屋 ・ 清水寺まで歩いて7分</p>
+    <h1>笑顔は大きく、<br>串はもっと大きく。</h1>
+    <p class="status"><i></i>営業時間外（10:00から）・営業時間は確認中</p>
+  </div>
+  <div class="kifuda"><a href="#menu">お品書きを見る</a><a href="#map">行き方を見る</a></div>
+</main>
+<div class="ticker" aria-hidden="true"><div class="ticker__in">
+  えび串<em>◆</em>SHRIMP<em>◆</em>黒毛和牛<em>◆</em>WAGYU<em>◆</em>神戸牛<em>◆</em>KOBE BEEF<em>◆</em>毎日 10:00〜<em>◆</em>そうすけ<em>◆</em>
+  えび串<em>◆</em>SHRIMP<em>◆</em>黒毛和牛<em>◆</em>WAGYU<em>◆</em>神戸牛<em>◆</em>KOBE BEEF<em>◆</em>毎日 10:00〜<em>◆</em>そうすけ<em>◆</em></div></div>
+<p class="note">（ここから下はまだ。最初の画面だけの見本です）</p>
+</body>
+</html>

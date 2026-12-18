@@ -1,0 +1,593 @@
+{
+  "_読み方": "お店ごとに変わる情報はすべてこのファイル。直したら `python3 build.py` を実行すると index.html と ja/index.html が作り直される。confirmed:false の項目は【要確認】。",
+  "sample": true,
+  "base_url": "https://sociablesns.github.io/sousuke-kyoto-sample/",
+  "made_by": {
+    "name": "Sociable",
+    "instagram": "sociable_official87"
+  },
+  "shop": {
+    "name": {
+      "en": "Sousuke",
+      "ja": "そうすけ"
+    },
+    "branch": {
+      "en": "Kiyomizu-dera",
+      "ja": "清水寺店"
+    },
+    "schema_name": "Sousuke Kiyomizu-dera",
+    "cuisine": [
+      "Japanese",
+      "Kushiyaki",
+      "Skewers"
+    ],
+    "price_range": "¥1,000–2,000",
+    "place_id": "ChIJCRqWN_UJAWARYXvjmR7hLpM",
+    "instagram": "sosuke_kyoto714",
+    "rating": {
+      "value": "4.8",
+      "source": "Google"
+    },
+    "address": {
+      "ja": "〒605-0846 京都府京都市東山区五条橋東6丁目541-2",
+      "en": "6-541-2 Gojobashi-higashi, Higashiyama-ku, Kyoto 605-0846",
+      "street": "6-541-2 Gojobashi-higashi",
+      "locality": "Higashiyama-ku, Kyoto",
+      "region": "Kyoto",
+      "country": "JP",
+      "confirmed": true,
+      "_memo": "2026-12-17 Googleマップの埋め込み（そうすけ 清水寺店のピン）の表示で確認",
+      "postal": "605-0846"
+    },
+    "phone": null,
+    "hours": {
+      "open": "10:00",
+      "close": "17:00",
+      "every_day": true,
+      "confirmed": false,
+      "_memo": "エリアメモ＝10:00〜17:00／Instagram案＝10:00〜18:00。年中無休は2026-12-15にお店に確認済み。閉店時間が【要確認】"
+    },
+    "walk_min": 7,
+    "kobe_beef_certified": true
+  },
+  "photos": {
+    "hero": {
+      "src": "hero-shrimp.jpg",
+      "w": 1200,
+      "h": 1600
+    },
+    "og": "og.jpg"
+  },
+  "text": {
+    "en": {
+      "lang_label": "English",
+      "title": "Sousuke Kiyomizu-dera | Shrimp & Wagyu Skewers near Kiyomizu-dera, Kyoto",
+      "description": "Grilled jumbo shrimp, wagyu and Kobe beef skewers on Kiyomizu-zaka, a 7-minute walk to Kiyomizu-dera. English menu, seats inside, takeout. Open every day from 10:00.",
+      "sample_bar": "Sample site — made by Sociable for review",
+      "eyebrow": "Skewers on Kiyomizu-zaka · 7 min walk to Kiyomizu-dera",
+      "headline": "Big smiles,<br>bigger skewers.",
+      "lead": "Jumbo shrimp, wagyu and certified Kobe beef, grilled fresh on the slope up to Kiyomizu-dera.",
+      "btn_menu": "See the menu",
+      "btn_dir": "Get directions",
+      "open_now": "Open now",
+      "closed_now": "Closed now",
+      "until": "until",
+      "opens_at": "opens at",
+      "hours_tbc": "hours to be confirmed",
+      "sig_kicker": "Start here",
+      "sig_title": "The three most people order",
+      "sig": [
+        {
+          "item": "shrimp",
+          "body": "Our signature. Wild-caught shrimp, grilled whole on one skewer — big enough to share, juicy enough not to."
+        },
+        {
+          "item": "kuroge",
+          "body": "Japanese Black wagyu on a skewer, served with a little wasabi on the side."
+        },
+        {
+          "item": "dashimaki",
+          "body": "Fluffy rolled omelette with Kyoto's own Kujo green onion. A soft break between skewers."
+        }
+      ],
+      "menu_kicker": "Menu",
+      "menu_title": "Everything on the grill",
+      "menu_note": "Prices in yen. English menu available in the shop.",
+      "price_ask": "Ask in shop",
+      "kobe_badge": "Certified Kobe Beef",
+      "kobe_note": "Our Kobe beef is certified by the Kobe Beef Marketing & Distribution Promotion Association.",
+      "about_kicker": "Why stop here",
+      "about_title": "Had your fill of sweets?",
+      "about_body": "The streets around Kiyomizu-dera are full of matcha, mochi and soft serve. We grill something savory. Take a seat inside and rest your legs, or get it for takeout.",
+      "facts": [
+        "Seats\ninside",
+        "Takeout",
+        "English\nmenu",
+        "Open\ndaily"
+      ],
+      "visit_kicker": "Getting here",
+      "visit_title": "On the slope below Kiyomizu-dera",
+      "visit_walk": "7 min walk to Kiyomizu-dera",
+      "visit_stop": "The bus stop and taxi stand are right out front",
+      "visit_hours_label": "Hours",
+      "visit_hours": "Every day, 10:00–17:00",
+      "visit_address_label": "Address",
+      "btn_maps": "Open in Google Maps",
+      "reviews_title": "on Google",
+      "reviews_body": "Rated 4.8 by visitors on Google Maps.",
+      "btn_reviews": "Read reviews",
+      "btn_write": "Write a review",
+      "ig_title": "See today's skewers on Instagram",
+      "btn_ig": "Follow",
+      "bar_menu": "Menu",
+      "bar_map": "Map",
+      "bar_ig": "Instagram",
+      "footer_made": "Website by",
+      "jp_hint": "日本語で見る",
+      "know_title": "Good to know",
+      "know": [
+        "No vegetarian skewers at the moment.",
+        "Sit-down seats and benches inside — a good place to rest between temples."
+      ],
+      "budget_label": "Budget",
+      "budget": "About ¥1,000–2,000 per person",
+      "slot_label": "Coming soon",
+      "slot_prefix": "To be added: ",
+      "news_title": "News",
+      "news": [
+        {
+          "date": "Dec",
+          "text": "New Year holiday hours (Dec 31 – Jan 3) will be posted here.",
+          "tbc": true
+        },
+        {
+          "date": "",
+          "text": "Seasonal menu items will be announced here.",
+          "tbc": true
+        }
+      ],
+      "kodawari_title": "Grilled fresh, halfway up the slope.",
+      "kodawari_lead": "There's more to our skewers than size.",
+      "kodawari": [
+        {
+          "icon": "kushi",
+          "title": "How we grill",
+          "text": "Charcoal or not, and what we pay attention to on the grill.",
+          "tbc": true
+        },
+        {
+          "icon": "ebi",
+          "title": "About the shrimp",
+          "text": "Where our shrimp come from, and why we chose them this big.",
+          "tbc": true
+        },
+        {
+          "icon": "tsubaki",
+          "title": "Why we opened",
+          "text": "The owner's story, and how we hope you'll spend your time here.",
+          "tbc": true
+        }
+      ],
+      "grill_slot": "Photo of our skewers on the grill (coming soon)",
+      "faq_title": "Questions visitors ask",
+      "faq": [
+        {
+          "q": "Is there usually a wait?",
+          "slot": "Busy hours, to be confirmed with the shop."
+        },
+        {
+          "q": "Can I make a reservation?",
+          "slot": "Reservations and group visits, to be confirmed with the shop."
+        },
+        {
+          "q": "Do you take credit cards or mobile payment?",
+          "slot": "Payment methods, to be confirmed with the shop."
+        },
+        {
+          "q": "Can I get takeout?",
+          "a": "Yes. You can also sit down inside and rest for a while."
+        },
+        {
+          "q": "Do you have vegetarian or pork-free options?",
+          "a": "There are no vegetarian skewers at the moment.",
+          "slot": "Pork and allergy information, to be confirmed with the shop."
+        }
+      ],
+      "pay_label": "Payment",
+      "pay_slot": "to be confirmed with the shop",
+      "branches_title": "Our other shops",
+      "branches_lead": "Sousuke has three shops in Kyoto. If Kiyomizu-dera is busy, try one of the others.",
+      "branches": [
+        {
+          "name": "Kiyomizu-dera",
+          "here": true
+        },
+        {
+          "name": "Gion",
+          "tbc": true,
+          "slot": "Address and hours"
+        },
+        {
+          "name": "Ishibe-koji",
+          "tbc": true,
+          "slot": "Address and hours"
+        }
+      ],
+      "here_label": "You are here",
+      "about_quote": "Had your fill<br>of sweets?"
+    },
+    "ja": {
+      "lang_label": "日本語",
+      "title": "そうすけ 清水寺店｜清水寺近くの串焼き（えび串・和牛串）",
+      "description": "清水坂の串焼き店。大きな天然えび串、黒毛和牛・神戸牛の串、九条ねぎのだし巻き。清水寺まで歩いて7分。店内の席でひと休みも、お持ち帰りも。年中無休・10時から。",
+      "sample_bar": "見本 — Sociable 制作（ご確認用）",
+      "eyebrow": "清水坂の串焼き店 ・ 清水寺まで歩いて7分",
+      "headline": "笑顔は大きく、<br>串はもっと大きく。",
+      "lead": "大きな天然えびに、黒毛和牛、神戸牛。清水寺へ向かう坂の途中で、焼きたての串を。",
+      "btn_menu": "メニューを見る",
+      "btn_dir": "行き方を見る",
+      "open_now": "営業中",
+      "closed_now": "営業時間外",
+      "until": "",
+      "opens_at": "",
+      "hours_tbc": "営業時間は確認中",
+      "sig_kicker": "はじめての方へ",
+      "sig_title": "まず頼みたい3本",
+      "sig": [
+        {
+          "item": "shrimp",
+          "body": "そうすけの看板。天然えびを1本まるごと串に。大きくて、ぷりぷり。"
+        },
+        {
+          "item": "kuroge",
+          "body": "黒毛和牛をそのまま串に。わさびを添えてどうぞ。"
+        },
+        {
+          "item": "dashimaki",
+          "body": "京都の九条ねぎを巻いた、ふんわりだし巻き。串の合間にどうぞ。"
+        }
+      ],
+      "menu_kicker": "お品書き",
+      "menu_title": "メニュー",
+      "menu_note": "価格は円。店内に英語のメニューもあります。",
+      "price_ask": "店頭で",
+      "kobe_badge": "神戸ビーフ認定",
+      "kobe_note": "当店の神戸牛は、神戸肉流通推進協議会の認定を受けています。",
+      "about_kicker": "そうすけについて",
+      "about_title": "甘いものが続いたら、串で一服。",
+      "about_body": "清水寺のまわりは、抹茶やお餅、ソフトクリームのお店が多い通り。そうすけは、しょっぱい串を焼くお店です。店内の席でひと休みも、お持ち帰りもどうぞ。",
+      "facts": [
+        "店内に\n席あり",
+        "お持ち帰り\nOK",
+        "英語の\nメニュー",
+        "年中\n無休"
+      ],
+      "visit_kicker": "アクセス",
+      "visit_title": "清水寺へ向かう坂の途中",
+      "visit_walk": "清水寺まで歩いて7分",
+      "visit_stop": "お店の前がバス停とタクシー乗り場です",
+      "visit_hours_label": "営業時間",
+      "visit_hours": "毎日 10:00〜17:00",
+      "visit_address_label": "住所",
+      "btn_maps": "Googleマップで開く",
+      "reviews_title": "Googleの口コミ",
+      "reviews_body": "Googleマップで、たくさんの方に★4.8をいただいています。",
+      "btn_reviews": "口コミを見る",
+      "btn_write": "口コミを書く",
+      "ig_title": "今日の串は、Instagramで",
+      "btn_ig": "フォローする",
+      "bar_menu": "メニュー",
+      "bar_map": "地図",
+      "bar_ig": "Instagram",
+      "footer_made": "ホームページ制作",
+      "jp_hint": "",
+      "know_title": "ご来店の前に",
+      "know": [
+        "ベジタリアン向けの串は、いまはありません。",
+        "店内に座れる席があります。お寺めぐりの合間の休憩にどうぞ。"
+      ],
+      "budget_label": "ご予算",
+      "budget": "おひとり 1,000〜2,000円ほど",
+      "slot_label": "準備中",
+      "slot_prefix": "ここに入ります：",
+      "news_title": "お知らせ",
+      "news": [
+        {
+          "date": "12月",
+          "text": "年末年始（12/31〜1/3）の営業時間は、決まりしだいここでお知らせします。",
+          "tbc": true
+        },
+        {
+          "date": "",
+          "text": "季節のメニューが始まったら、ここに載せます。",
+          "tbc": true
+        }
+      ],
+      "kodawari_title": "焼きたてを、坂の途中で。",
+      "kodawari_lead": "大きいだけじゃない、そうすけの串の話。",
+      "kodawari": [
+        {
+          "icon": "kushi",
+          "title": "焼き方のこと",
+          "text": "炭火かどうか、焼くときに気をつけていること。",
+          "tbc": true
+        },
+        {
+          "icon": "ebi",
+          "title": "えびのこと",
+          "text": "えびはどこのものか、なぜこの大きさにしたのか。",
+          "tbc": true
+        },
+        {
+          "icon": "tsubaki",
+          "title": "お店の想い",
+          "text": "上田さんがお店を始めたきっかけ。お客さんにどう過ごしてほしいか。",
+          "tbc": true
+        }
+      ],
+      "grill_slot": "串を焼いているところの写真（撮影予定）",
+      "faq_title": "よくある質問",
+      "faq": [
+        {
+          "q": "並ぶことはありますか？",
+          "slot": "混みやすい時間帯をお店に確認して書きます。"
+        },
+        {
+          "q": "予約はできますか？",
+          "slot": "予約の有無・団体の受け方をお店に確認して書きます。"
+        },
+        {
+          "q": "カードやスマホ決済は使えますか？",
+          "slot": "使えるお支払い方法をお店に確認して書きます。"
+        },
+        {
+          "q": "お持ち帰りはできますか？",
+          "a": "はい、できます。店内の席でひと休みしていくこともできます。"
+        },
+        {
+          "q": "ベジタリアン向けや、豚肉を使わない串はありますか？",
+          "a": "ベジタリアン向けの串は、いまはありません。",
+          "slot": "豚肉・アレルギーのことをお店に確認して書きます。"
+        }
+      ],
+      "pay_label": "お支払い",
+      "pay_slot": "お店に確認して書きます",
+      "branches_title": "ほかのお店",
+      "branches_lead": "そうすけは京都に3店舗。清水寺店が混んでいる時は、ほかのお店へもどうぞ。",
+      "branches": [
+        {
+          "name": "清水寺店",
+          "here": true
+        },
+        {
+          "name": "祇園店",
+          "tbc": true,
+          "slot": "住所・営業時間"
+        },
+        {
+          "name": "石塀小路店",
+          "tbc": true,
+          "slot": "住所・営業時間"
+        }
+      ],
+      "here_label": "このお店",
+      "about_quote": "甘いものが続いたら、<br>串で一服。"
+    }
+  },
+  "menu": [
+    {
+      "id": "seafood",
+      "name": {
+        "en": "Seafood skewers",
+        "ja": "海鮮串"
+      },
+      "items": [
+        {
+          "id": "shrimp",
+          "en": "Jumbo Shrimp Skewer",
+          "ja": "えび串",
+          "price": 1000,
+          "img": "shrimp.jpg",
+          "signature": true
+        },
+        {
+          "id": "scallop",
+          "en": "Scallop Skewer",
+          "ja": "ホタテ串",
+          "price": 800,
+          "img": "scallop.jpg"
+        },
+        {
+          "id": "squid",
+          "en": "Squid Tentacle Skewer (Geso)",
+          "ja": "ゲソ串",
+          "price": 800,
+          "img": "squid.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wagyu",
+      "name": {
+        "en": "Wagyu & beef skewers",
+        "ja": "和牛・牛串"
+      },
+      "kobe_note": true,
+      "items": [
+        {
+          "id": "kobe",
+          "en": "Kobe Beef Sirloin Skewer",
+          "ja": "神戸牛串（サーロイン）",
+          "price": 2800
+        },
+        {
+          "id": "kuroge",
+          "en": "Japanese Black Wagyu Skewer (Kuroge Wagyu)",
+          "ja": "黒毛和牛串",
+          "price": 2000,
+          "img": "wagyu.jpg",
+          "signature": true
+        },
+        {
+          "id": "bigsteak",
+          "en": "Big Steak Skewer",
+          "ja": "ビッグステーキ串",
+          "price": 1800
+        },
+        {
+          "id": "tongue",
+          "en": "Premium Beef Tongue Skewer",
+          "ja": "特上牛タン串",
+          "price": 1300
+        },
+        {
+          "id": "harami",
+          "en": "Skirt Steak Skewer (Harami)",
+          "ja": "ハラミステーキ串",
+          "price": 1000
+        }
+      ]
+    },
+    {
+      "id": "sides",
+      "name": {
+        "en": "Small plates",
+        "ja": "一品"
+      },
+      "items": [
+        {
+          "id": "dashimaki",
+          "en": "Rolled Omelette with Kujo Green Onion (Dashimaki)",
+          "ja": "九条ネギだし巻き",
+          "price": 500,
+          "img": "dashimaki.jpg",
+          "signature": true
+        },
+        {
+          "id": "dashimaki-dashi",
+          "en": "Rolled Omelette in Flying Fish Dashi",
+          "ja": "九条ネギだし巻き あごだし浸し",
+          "price": null,
+          "img": "dashimaki-dashi.jpg"
+        },
+        {
+          "id": "karaage",
+          "en": "Japanese Fried Chicken (Karaage)",
+          "ja": "鶏のからあげ",
+          "price": null,
+          "img": "karaage.jpg"
+        },
+        {
+          "id": "eel-onigiri",
+          "en": "Eel Onigiri (Unagi)",
+          "ja": "うなぎおにぎり",
+          "price": 600
+        }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": {
+        "en": "Drinks",
+        "ja": "ドリンク"
+      },
+      "items": [
+        {
+          "id": "beer",
+          "en": "Draft Beer / Highball / Lemon Sour",
+          "ja": "生ビール・ハイボール・レモンサワー",
+          "price": 600
+        },
+        {
+          "id": "soda",
+          "en": "Melon Soda / Ramune Blue / Calpico / Lemonade / Lemon Squash",
+          "ja": "メロンソーダ・ラムネブルー・カルピス・レモネード・レモンスカッシュ",
+          "price": 600
+        },
+        {
+          "id": "creamsoda",
+          "en": "Cream Soda",
+          "ja": "クリームソーダ",
+          "price": 700
+        },
+        {
+          "id": "tea",
+          "en": "Oolong Tea / Cola",
+          "ja": "烏龍茶・コーラ",
+          "price": 400
+        }
+      ]
+    },
+    {
+      "id": "sweets",
+      "name": {
+        "en": "Something sweet",
+        "ja": "甘いもの"
+      },
+      "items": [
+        {
+          "id": "softserve",
+          "en": "Vanilla / Matcha Soft Serve",
+          "ja": "ソフトクリーム（バニラ・抹茶）",
+          "price": null
+        },
+        {
+          "id": "kakigori",
+          "en": "Shaved Ice (Kakigori)",
+          "ja": "かき氷",
+          "price": null
+        }
+      ]
+    }
+  ],
+  "gallery": [
+    {
+      "src": "interior-zashiki.jpg",
+      "w": 900,
+      "h": 1200,
+      "alt": {
+        "en": "Tatami-style bench seating with red cushions inside Sousuke",
+        "ja": "店内の座敷席"
+      }
+    },
+    {
+      "src": "interior-sofa.jpg",
+      "w": 750,
+      "h": 1000,
+      "alt": {
+        "en": "Sofa seats with shrimp-shaped cushions",
+        "ja": "えびのクッションが並ぶソファ席"
+      }
+    },
+    {
+      "src": "exterior-evening.jpg",
+      "w": 900,
+      "h": 1200,
+      "alt": {
+        "en": "Sousuke's shopfront on Kiyomizu-zaka in the evening",
+        "ja": "夕方のそうすけの店構え"
+      }
+    }
+  ],
+  "visit_photo": {
+    "src": "exterior-day.jpg",
+    "w": 900,
+    "h": 1200,
+    "alt": {
+      "en": "Sousuke's shopfront by day, with the Kobe Beef sign above the awning",
+      "ja": "昼のそうすけの店構え"
+    }
+  },
+  "tate": {
+    "news": "お知らせ",
+    "sig": "おすすめ",
+    "menu": "お品書き",
+    "kodawari": "こだわり",
+    "about": "お店のこと",
+    "visit": "道案内",
+    "faq": "よくある質問",
+    "branches": "ほかのお店",
+    "social": "口コミ"
+  },
+  "_枠の読み方": "tbc:true の項目は「まだお店に聞いていない枠」。ページでは点線の枠で出る。答えをもらったら文を書き換えて tbc を消す。"
+}
