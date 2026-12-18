@@ -140,7 +140,9 @@ span.slot{display:inline-block;padding:2px 8px}
 .news__title{writing-mode:vertical-rl;font-family:var(--display);font-weight:400;font-size:16px;letter-spacing:.2em;color:var(--enji);border-left:1px solid var(--wood);padding-left:10px;flex:none;line-height:1}
 .news__title small{font-family:var(--body);font-size:10px;letter-spacing:.1em;margin-top:8px;writing-mode:horizontal-tb;display:none}
 .news__list{list-style:none;flex:1;display:grid;gap:8px;font-size:13.5px}
-.news__list li{display:grid;grid-template-columns:3.2em 1fr;gap:8px;align-items:baseline}
+.news__list li{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:8px;align-items:start}
+.news__list time{padding-top:10px}
+.news__list .slot{padding:8px 10px;font-size:12.5px}
 .news__list time{font-weight:700;color:var(--enji-hi);font-size:12.5px}
 
 /* ---------- まず頼みたい3本：形を変えて、左右に振る ---------- */

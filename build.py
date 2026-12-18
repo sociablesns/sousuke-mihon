@@ -179,8 +179,8 @@ def news(lang, t):
     rows = []
     for n in t["news"]:
         date = f'<time>{e(n["date"])}</time>' if n.get("date") else '<time aria-hidden="true">—</time>'
-        body = slot(t, n["text"], inline=True) if n.get("tbc") else e(n["text"])
-        rows.append(f"<li>{date}<span>{body}</span></li>")
+        body = slot(t, n["text"]) if n.get("tbc") else e(n["text"])
+        rows.append(f"<li>{date}<div>{body}</div></li>")
     return "".join(rows)
 
 
