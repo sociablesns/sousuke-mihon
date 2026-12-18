@@ -88,7 +88,7 @@ html.intro .loader{display:flex;position:fixed;inset:0;z-index:100;cursor:pointe
 .stamp{width:96px;height:96px;position:relative;display:grid;place-items:center;text-decoration:none;color:var(--enji);transition:transform .2s}
 .stamp svg{position:absolute;inset:0;width:100%;height:100%}
 .stamp svg path{fill:var(--cream)}
-.stamp .ring{fill:none;stroke:var(--enji-hi);stroke-dasharray:2 4;transform-origin:50% 50%;animation:spin 18s linear infinite}
+.stamp .ring{fill:none;stroke:var(--enji-hi);stroke-dasharray:2 4;transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
 .stamp span{position:relative;font-family:var(--display);font-size:14.5px;line-height:1.15;text-align:center;padding:0 10px}
 .stamp span small{display:block;font-family:var(--body);font-size:9px;font-weight:700;letter-spacing:.12em;margin-top:3px}
 .stamp:hover{transform:rotate(-6deg)}
@@ -175,7 +175,7 @@ span.slot{display:inline-block;padding:2px 8px}
 .tabs{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 0;margin:0 -20px 0;padding-left:20px;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
 .tabs[hidden]{display:none}
-.tabs button{flex:none;font:inherit;font-weight:700;font-size:13.5px;border:0;cursor:pointer;min-height:44px;padding:8px 16px 10px;color:var(--sumi);
+.tabs button{flex:none;font:inherit;font-weight:700;font-size:12.5px;border:0;cursor:pointer;min-height:44px;padding:8px 10px 10px;color:var(--sumi);
   background:var(--wood);clip-path:polygon(0 6px,6px 0,calc(100% - 6px) 0,100% 6px,100% 100%,0 100%);transition:transform .2s,background .2s}
 .tabs button[aria-selected="true"]{background:var(--enji);color:var(--cream);transform:translateY(-3px)}
 .board{background:var(--cream);border:1px solid var(--wood);box-shadow:inset 0 0 0 5px var(--cream),inset 0 0 0 6px var(--enji-hi),0 10px 24px rgba(59,37,36,.12);padding:22px 18px 18px}
@@ -205,7 +205,8 @@ span.slot{display:inline-block;padding:2px 8px}
 .kodawari .lead{opacity:.9}
 .kd__grid{display:grid;gap:16px}
 .kd{background:rgba(92,18,16,.75);border:1px solid rgba(243,230,207,.35);padding:18px 18px 20px;position:relative}
-.kd .mo{width:64px;height:44px;color:var(--wood);margin-bottom:8px}
+.kd .mo{display:block;width:64px;height:44px;color:var(--wood);margin-bottom:8px}
+.kd .mo--tsubaki{position:static;width:48px;height:48px;opacity:1}
 .kd__title{font-family:var(--display);font-weight:400;font-size:20px;margin-bottom:10px}
 .grill{border:1px solid rgba(243,230,207,.35);background:rgba(92,18,16,.75);padding:18px;display:grid;gap:12px;align-content:center;justify-items:center;text-align:center;min-height:180px}
 .grill .mo{width:120px;height:80px;color:var(--wood)}
@@ -262,7 +263,7 @@ span.slot{display:inline-block;padding:2px 8px}
 .qa__a>div{display:grid;gap:8px;padding-top:4px}
 
 /* ---------- ほかのお店：小さなのれん ---------- */
-.br__list{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.br__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:520px}
 .br{display:flex;flex-direction:column}
 .br__noren{background:var(--enji);color:var(--cream);clip-path:polygon(0 0,100% 0,100% 100%,52% 100%,50% 82%,48% 100%,0 100%);
   height:112px;display:grid;place-items:center;transform-origin:50% 0;animation:sway 5s ease-in-out infinite;border-top:6px solid var(--wood-deep)}
@@ -334,3 +335,5 @@ span.slot{display:inline-block;padding:2px 8px}
   .mo--tsubaki *{stroke-dashoffset:0}
   .steam path{opacity:.5}
 }
+.ticket .slot__label{background:var(--enji-hi);color:var(--cream)}
+.ticket .slot{color:var(--sumi)}

@@ -80,7 +80,7 @@ def tate(key):
 def head(key, title, lang, hid, sub=None):
     sub_html = f'<p class="sec-head__sub" lang="ja">{e(sub)}</p>' if (sub and lang == "en") else ""
     return (f'<div class="sec-head rv">{tate(key)}<div class="sec-head__txt">'
-            f'<h2 class="h2" id="{hid}">{title}</h2>{sub_html}</div></div>')
+            f'<h2 class="h2" id="{hid}">{title.replace(chr(10), "<br>")}</h2>{sub_html}</div></div>')
 
 
 def divider(kind, top, bottom):

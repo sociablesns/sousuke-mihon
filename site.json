@@ -1,7 +1,7 @@
 {
   "_読み方": "お店ごとに変わる情報はすべてこのファイル。直したら `python3 build.py` を実行すると index.html と ja/index.html が作り直される。confirmed:false の項目は【要確認】。",
   "sample": true,
-  "base_url": "https://sociablesns.github.io/sousuke-kyoto-sample/",
+  "base_url": "https://sociablesns.github.io/sousuke-mihon/",
   "made_by": {
     "name": "Sociable",
     "instagram": "sociable_official87"
@@ -42,10 +42,10 @@
     "phone": null,
     "hours": {
       "open": "10:00",
-      "close": "17:00",
+      "close": "18:00",
       "every_day": true,
-      "confirmed": false,
-      "_memo": "エリアメモ＝10:00〜17:00／Instagram案＝10:00〜18:00。年中無休は2026-12-15にお店に確認済み。閉店時間が【要確認】"
+      "confirmed": true,
+      "_memo": "2026-12-18 Googleマップの営業時間（お店が5週間前に更新）＝毎日10:00〜18:00。年中無休は2026-12-15にお店に確認済み。"
     },
     "walk_min": 7,
     "kobe_beef_certified": true
@@ -110,7 +110,7 @@
       "visit_walk": "7 min walk to Kiyomizu-dera",
       "visit_stop": "The bus stop and taxi stand are right out front",
       "visit_hours_label": "Hours",
-      "visit_hours": "Every day, 10:00–17:00",
+      "visit_hours": "Every day, 10:00–18:00",
       "visit_address_label": "Address",
       "btn_maps": "Open in Google Maps",
       "reviews_title": "on Google",
@@ -196,16 +196,11 @@
       "pay_label": "Payment",
       "pay_slot": "to be confirmed with the shop",
       "branches_title": "Our other shops",
-      "branches_lead": "Sousuke has three shops in Kyoto. If Kiyomizu-dera is busy, try one of the others.",
+      "branches_lead": "Sousuke has two shops in Kyoto. If Kiyomizu-dera is busy, try our Ishibe-koji shop.",
       "branches": [
         {
           "name": "Kiyomizu-dera",
           "here": true
-        },
-        {
-          "name": "Gion",
-          "tbc": true,
-          "slot": "Address and hours"
         },
         {
           "name": "Ishibe-koji",
@@ -263,11 +258,11 @@
         "年中\n無休"
       ],
       "visit_kicker": "アクセス",
-      "visit_title": "清水寺へ向かう坂の途中",
+      "visit_title": "清水寺へ向かう\n坂の途中",
       "visit_walk": "清水寺まで歩いて7分",
       "visit_stop": "お店の前がバス停とタクシー乗り場です",
       "visit_hours_label": "営業時間",
-      "visit_hours": "毎日 10:00〜17:00",
+      "visit_hours": "毎日 10:00〜18:00",
       "visit_address_label": "住所",
       "btn_maps": "Googleマップで開く",
       "reviews_title": "Googleの口コミ",
@@ -303,7 +298,7 @@
           "tbc": true
         }
       ],
-      "kodawari_title": "焼きたてを、坂の途中で。",
+      "kodawari_title": "焼きたてを、\n坂の途中で。",
       "kodawari_lead": "大きいだけじゃない、そうすけの串の話。",
       "kodawari": [
         {
@@ -353,16 +348,11 @@
       "pay_label": "お支払い",
       "pay_slot": "お店に確認して書きます",
       "branches_title": "ほかのお店",
-      "branches_lead": "そうすけは京都に3店舗。清水寺店が混んでいる時は、ほかのお店へもどうぞ。",
+      "branches_lead": "そうすけは京都に2店舗。清水寺店が混んでいる時は、石塀小路店へもどうぞ。",
       "branches": [
         {
           "name": "清水寺店",
           "here": true
-        },
-        {
-          "name": "祇園店",
-          "tbc": true,
-          "slot": "住所・営業時間"
         },
         {
           "name": "石塀小路店",
