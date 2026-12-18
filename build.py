@@ -60,7 +60,7 @@ STAMP_EDGE = "M43 1l5 4 6-2 4 5 6 0 2 5 6 2 0 6 5 4-2 6 4 5-4 5 2 6-5 4 0 6-6 2-
 def stamp(href, main, small, ext=False):
     tgt = ' target="_blank" rel="noopener"' if ext else ""
     return (f'<a class="stamp" href="{e(href)}"{tgt}><svg viewBox="0 0 86 86" aria-hidden="true">'
-            f'<path d="{STAMP_EDGE}"/><circle class="ring" cx="43" cy="43" r="33"/></svg>'
+            f'<path d="{STAMP_EDGE}"/></svg><i class="stamp__ring"></i>'
             f'<span>{e(main)}<small>{e(small)}</small></span></a>')
 
 

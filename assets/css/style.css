@@ -88,7 +88,7 @@ html.intro .loader{display:flex;position:fixed;inset:0;z-index:100;cursor:pointe
 .stamp{width:96px;height:96px;position:relative;display:grid;place-items:center;text-decoration:none;color:var(--enji);transition:transform .2s}
 .stamp svg{position:absolute;inset:0;width:100%;height:100%}
 .stamp svg path{fill:var(--cream)}
-.stamp .ring{fill:none;stroke:var(--enji-hi);stroke-dasharray:2 4;transform-box:fill-box;transform-origin:center;animation:spin 18s linear infinite}
+.stamp__ring{position:absolute;inset:11px;border:1.5px dashed var(--enji-hi);border-radius:50%;animation:spin 18s linear infinite}
 .stamp span{position:relative;font-family:var(--display);font-size:14.5px;line-height:1.15;text-align:center;padding:0 10px}
 .stamp span small{display:block;font-family:var(--body);font-size:9px;font-weight:700;letter-spacing:.12em;margin-top:3px}
 .stamp:hover{transform:rotate(-6deg)}
