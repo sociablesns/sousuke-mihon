@@ -22,7 +22,7 @@ a{color:inherit}
 .paper{position:fixed;inset:0;background:var(--paper);mix-blend-mode:multiply;pointer-events:none;z-index:60;opacity:.8}
 .sample{position:relative;z-index:61;background:var(--sumi);color:var(--cream);font-size:11px;text-align:center;padding:5px 8px;letter-spacing:.08em}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px;position:relative}
-.wrap--narrow{max-width:760px}
+.wrap--narrow>*{max-width:760px}
 
 /* ---------- 読み込み：縦書きの「そうすけ」→ のれんが割れて開く（初回だけ・1.1秒） ---------- */
 .loader{display:none}
@@ -75,7 +75,7 @@ html.intro .loader{display:flex;position:fixed;inset:0;z-index:100;cursor:pointe
 @keyframes draw{to{stroke-dashoffset:0}}
 .hero__copy{text-align:center;margin-top:22px}
 .eyebrow{font-size:12px;letter-spacing:.16em;opacity:.85}
-.hero__title{font-family:var(--display);font-weight:400;font-size:clamp(30px,8.6vw,50px);line-height:1.35;letter-spacing:.05em;margin-top:8px}
+.hero__title{font-family:var(--display);font-weight:400;font-size:clamp(26px,8.4vw,50px);line-height:1.35;letter-spacing:.05em;margin-top:8px}
 .hero__title span{display:inline-block;animation:up .6s calc(var(--d) + var(--i) * .12s) both}
 @keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .hero__lead{font-size:14px;opacity:.9;max-width:30em;margin:10px auto 0}
@@ -324,7 +324,6 @@ span.slot{display:inline-block;padding:2px 8px}
   .bar{display:none}
 }
 @media (min-width:1000px){
-  .kd__grid{grid-template-columns:repeat(4,1fr)}
 }
 
 /* ---------- 動きを減らす設定 ---------- */
@@ -337,3 +336,16 @@ span.slot{display:inline-block;padding:2px 8px}
 }
 .ticket .slot__label{background:var(--enji-hi);color:var(--cream)}
 .ticket .slot{color:var(--sumi)}
+/* 見出しの行：決めた所でだけ折る。入りきらない時だけ、行の中で折れる */
+.ln{display:inline-block}
+.h2,.ig__title,.hero__title{text-wrap:balance}
+.about .h2{font-size:clamp(20px,calc((100vw - 110px) / 10.6),34px)}
+@media (min-width:760px){
+  .hero__title{font-size:clamp(30px,3.6vw,48px)}
+  .about .h2{font-size:clamp(22px,calc((50vw - 130px) / 10.6),34px)}
+}
+/* 飾りの絵は、見出しと重ならない広さの時だけ出す */
+@media (max-width:759px){.sigs .mo--ebi{display:none}}
+@media (max-width:419px){.sig__name{font-size:19px}}
+html[lang="en"] .br__noren h3{font-size:13px;letter-spacing:.02em}
+@media (max-width:339px){.sig__name{font-size:17px}}

@@ -117,7 +117,7 @@
       "reviews_body": "Rated 4.8 by visitors on Google Maps.",
       "btn_reviews": "Read reviews",
       "btn_write": "Write a review",
-      "ig_title": "See today's skewers on Instagram",
+      "ig_title": "See today's skewers\non Instagram",
       "btn_ig": "Follow",
       "bar_menu": "Menu",
       "bar_map": "Map",
@@ -269,7 +269,7 @@
       "reviews_body": "Googleマップで、たくさんの方に★4.8をいただいています。",
       "btn_reviews": "口コミを見る",
       "btn_write": "口コミを書く",
-      "ig_title": "今日の串は、Instagramで",
+      "ig_title": "今日の串は、\nInstagramで",
       "btn_ig": "フォローする",
       "bar_menu": "メニュー",
       "bar_map": "地図",
@@ -346,7 +346,7 @@
         }
       ],
       "pay_label": "お支払い",
-      "pay_slot": "お店に確認して書きます",
+      "pay_slot": "お店に確認中",
       "branches_title": "ほかのお店",
       "branches_lead": "そうすけは京都に2店舗。清水寺店が混んでいる時は、石塀小路店へもどうぞ。",
       "branches": [

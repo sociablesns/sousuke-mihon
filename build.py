@@ -6,6 +6,7 @@ Python の標準機能だけで動く（追加のインストールなし）。
 tbc:true の項目は「まだお店に聞いていない枠」＝点線の枠で出る。
 """
 import json
+import re
 import os
 import urllib.parse
 from html import escape
@@ -17,6 +18,17 @@ TATE = D["tate"]
 LANGS = ["en", "ja"]
 PATH = {"en": "", "ja": "ja/"}
 ROOT = {"en": "", "ja": "../"}
+
+
+def _ver(rel):
+    """ファイルの中身から作る短い番号。中身が変わると番号も変わるので、スマホが古い見た目を使い続けない。"""
+    import hashlib
+    with open(os.path.join(HERE, rel), "rb") as f:
+        return hashlib.sha1(f.read()).hexdigest()[:8]
+
+
+CSS_V = _ver("assets/css/style.css")
+JS_V = _ver("assets/js/main.js")
 
 
 def e(s):
@@ -54,7 +66,18 @@ SVG = {
     "fuji": '<svg class="mo mo--fuji" viewBox="0 0 84 120" aria-hidden="true"><path d="M10 0c6 20 14 30 30 34M40 34c-2 20 2 40 0 80"/><ellipse cx="40" cy="44" rx="10" ry="6"/><ellipse cx="34" cy="56" rx="9" ry="5.5"/><ellipse cx="45" cy="64" rx="8.5" ry="5"/><ellipse cx="37" cy="75" rx="7.5" ry="4.5"/><ellipse cx="43" cy="85" rx="6.5" ry="4"/><ellipse cx="39" cy="95" rx="5" ry="3.2"/><ellipse cx="41" cy="104" rx="3.5" ry="2.4"/><path d="M40 34c10-6 20-4 26 4-8 4-18 2-26-4z"/></svg>',
     "steam": '<svg class="steam" viewBox="0 0 120 70" aria-hidden="true"><path d="M40 68c-8-10 8-16 0-28s6-18 0-34"/><path d="M60 68c-8-10 8-16 0-28s6-18 0-34"/><path d="M80 68c-8-10 8-16 0-28s6-18 0-34"/></svg>',
 }
-STAMP_EDGE = "M43 1l5 4 6-2 4 5 6 0 2 5 6 2 0 6 5 4-2 6 4 5-4 5 2 6-5 4 0 6-6 2-2 5-6 0-4 5-6-2-5 4-5-4-6 2-4-5-6 0-2-5-6-2 0-6-5-4 2-6-4-5 4-5-2-6 5-4 0-6 6-2 2-5 6 0 4-5 6 2z"
+def _stamp_edge(n=22, r_out=42, r_in=37.5, c=43):
+    """はんこ型のギザギザ。中心(43,43)の円に沿って、外と内の点を交互に置く（手で打たないので必ず真ん中にそろう）。"""
+    import math
+    pts = []
+    for i in range(n * 2):
+        r = r_out if i % 2 == 0 else r_in
+        a = math.pi * i / n - math.pi / 2
+        pts.append(f"{c + r * math.cos(a):.2f} {c + r * math.sin(a):.2f}")
+    return "M" + " L".join(pts) + "Z"
+
+
+STAMP_EDGE = _stamp_edge()
 
 
 def stamp(href, main, small, ext=False):
@@ -77,10 +100,16 @@ def tate(key):
     return f'<p class="tate" aria-hidden="true" lang="ja">{chars}</p>'
 
 
+def lines(text):
+    """見出しの行。「\n」か「<br>」で区切った1行ずつを、なるべく途中で折れないかたまりにする。"""
+    parts = re.split(r"<br>|\n", text)
+    return "".join(f'<span class="ln">{p}</span>' for p in parts)
+
+
 def head(key, title, lang, hid, sub=None):
     sub_html = f'<p class="sec-head__sub" lang="ja">{e(sub)}</p>' if (sub and lang == "en") else ""
     return (f'<div class="sec-head rv">{tate(key)}<div class="sec-head__txt">'
-            f'<h2 class="h2" id="{hid}">{title.replace(chr(10), "<br>")}</h2>{sub_html}</div></div>')
+            f'<h2 class="h2" id="{hid}">{lines(title)}</h2>{sub_html}</div></div>')
 
 
 def divider(kind, top, bottom):
@@ -231,7 +260,7 @@ def display_chars():
         t = D["text"][lang]
         for k in ["headline", "sig_title", "menu_title", "about_quote", "visit_title", "ig_title", "reviews_title",
                   "news_title", "kodawari_title", "faq_title", "branches_title", "btn_menu", "btn_dir"]:
-            chars |= set(t[k].replace("<br>", ""))
+            chars |= set(t[k].replace("<br>", "").replace("\n", ""))
         for k in t["kodawari"]:
             chars |= set(k["title"])
         for b in t["branches"]:
@@ -303,7 +332,7 @@ def page(lang):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Antique&text={display_chars()}&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&display=swap">
-<link rel="stylesheet" href="{r}assets/css/style.css">
+<link rel="stylesheet" href="{r}assets/css/style.css?v={CSS_V}">
 <script>(function(d){{d.className+=" js";try{{if(!sessionStorage.getItem("seen")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){{d.className+=" intro";sessionStorage.setItem("seen","1")}}}}catch(e){{}}}})(document.documentElement)</script>
 <script type="application/ld+json">
 {json_ld()}
@@ -458,7 +487,7 @@ def page(lang):
       </div>
       <div class="ig rv">
         {SVG["fuji"]}
-        <p class="ig__title">{e(t["ig_title"])}</p>
+        <p class="ig__title">{lines(e(t["ig_title"]))}</p>
         <p class="ig__handle">@{e(S["instagram"])}</p>
         <a class="kifuda kifuda--cream" href="{IG}" target="_blank" rel="noopener">{e(t["btn_ig"])}</a>
       </div>
@@ -478,7 +507,7 @@ def page(lang):
   <a href="{e(M["dir"])}" target="_blank" rel="noopener">{e(t["bar_map"])}</a>
   <a href="{IG}" target="_blank" rel="noopener">{e(t["bar_ig"])}</a>
 </nav>
-<script src="{r}assets/js/main.js" defer></script>
+<script src="{r}assets/js/main.js?v={JS_V}" defer></script>
 </body>
 </html>
 '''
